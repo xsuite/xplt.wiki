@@ -9,9 +9,9 @@ The user must also always have the ability to pass additional options to modify 
 
 ## Properties
 A core concept is the usage of properties, which are used to define
-- the attribute or key used to access the values from the data object
-- the units of the data, so that conversion to the desired display-unit can be handled
-- the labels for plot axes and legends
+- the attribute or key used to access the values from the data object (e.g. `betx`)
+- the units of the data, so that conversion to the desired display-unit can be handled (e.g. `m`)
+- the labels for plot axes and legends (e.g. `$\beta_x$`)
 
 This concept simplifies the extendability of the library, since a user can register new properties, overwrite labels and units, or register derived properties which are based on calculations using data from other properties. All plots can then immediately use the new or updated properties, without the need to change the individual implementation. In the same way, the developer can simply use the respective methods of the property to get the required data, labels etc.
 See https://eltos.github.io/xplt/examples/properties.html for usage examples
