@@ -26,3 +26,5 @@ Launch a Jupyter session for testing and debugging of the example notebooks
 pipenv run jupyter lab
 ```
 
+
+Development is done on the `main` branch directly for small changes, and vie separate feature branches and merge request for larger changes.
