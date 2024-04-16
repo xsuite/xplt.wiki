@@ -5,7 +5,7 @@ Prerequisites: Up-to-date python installation with pip
 
 Clone the repository
 ```bash
-git clone git@github.com:eltos/xplt.git
+git clone git@github.com:xsuite/xplt.git
 cd xplt
 ```
 
