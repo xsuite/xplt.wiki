@@ -11,19 +11,19 @@ cd xplt
 
 Setting up a virtual environment and install additional dependencies for development
 ```bash
-pip install pipenv
-pipenv install -e .
-pipenv install -r examples/requirements.txt
-pipenv install -r tests/requirements.txt
-pipenv install -r docs/requirements.txt
-pipenv install pre-commit
+virtualenv .venv
+source .venv/bin/activate
+pip install -r requirements/tests-requirements-py3.12.txt # adjust python version
+pip install -r requirements/docs-requirements.txt
+pip install -e .
+pip install pre-commit
 pre-commit install
 git config core.autocrlf input
 ```
 
 Launch a Jupyter session for testing and debugging of the example notebooks
 ```bash
-pipenv run jupyter lab
+jupyter lab
 ```
 
 ## Branches
