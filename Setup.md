@@ -13,8 +13,8 @@ Setting up a virtual environment and install additional dependencies for develop
 ```bash
 virtualenv .venv
 source .venv/bin/activate
+pip install -r requirements/docs-requirements.txt # optional, only for python 3.12
 pip install -r requirements/tests-requirements-py3.12.txt # adjust python version
-pip install -r requirements/docs-requirements.txt
 pip install -e .
 pip install pre-commit
 pre-commit install
