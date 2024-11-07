@@ -8,7 +8,7 @@ Publication to PyPI is automated via GitHub actions. The workflow is triggered b
   - For major or minor releases, this should be done by creating a release on GitHub  
   - For bug fix releases, only create the tag
   <!-- -->
-  *To keep the list of releases on GitHub concise, bug fix releases should be reflected by adding information to the corresponding minor release (where applicable). See previous releases for examples.*  
+  *To keep the list of releases on GitHub concise, bug fix releases should be reflected by adding information to the corresponding "Version 0.0.*" minor release (where applicable) and pointing the release to the new tag. See previous releases for examples.*  
 - When the tag is created, the release action (see [release.yaml](https://github.com/xsuite/xplt/blob/main/.github/workflows/release.yaml)) will automatically be triggered and will perform the deployment for you, i.e. it will
   > Check that the tag matches the version string  
   > Publish the package to test.pypi.org  
