@@ -14,4 +14,4 @@ pytest
 
 ## Linting
 
-The project uses pre-commit to check (and if possible fix) common oversights (formatting, docstrings, ...) automatically.
+The project uses [pre-commit](https://pre-commit.com/) and the pre-commit CI bot to check (and if possible fix) common oversights (formatting, docstrings, ...) automatically.
