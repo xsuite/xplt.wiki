@@ -12,3 +12,6 @@ source .venv/bin/activate
 pytest
 ```
 
+## Linting
+
+The project uses pre-commit to check (and if possible fix) common oversights (formatting, docstrings, ...) automatically.
