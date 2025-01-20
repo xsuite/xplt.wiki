@@ -13,4 +13,8 @@ Contributions follow the "inbound=outbound" licensing as defined by the [GitHub 
 
 ## Pull requests 
 
-To submit a bugfix or feature, check out and submit a PR to the `main` branch. 
+- To submit a feature:
+  - Check-out and open a PR against the `dev` branch
+- To submit a bugfix:
+  - Check-out and open a PR against the `main` branch (or `fix-*` branch for older versions)
+  - Don't forget to increment the bugfix number in the version string at the top of `__init__.py`
