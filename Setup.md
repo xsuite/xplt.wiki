@@ -7,6 +7,7 @@ Clone the repository
 ```bash
 git clone git@github.com:xsuite/xplt.git
 cd xplt
+git checkout dev  # development branch
 ```
 
 Setting up a virtual environment and install additional dependencies for development
@@ -25,8 +26,3 @@ Launch a Jupyter session for testing and debugging of the example notebooks
 ```bash
 jupyter lab
 ```
-
-## Branches
-
-- The main development is done on the `main` branch
-- Bugfixes for previous versions are done on separate `fix-v0.0` branches
