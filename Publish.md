@@ -4,14 +4,14 @@ Publication to PyPI is automated via GitHub actions and triggered via merging to
 
 Please make sure the example notebooks used for documentation are up-to-date, since they are deployed as-is.
 
-### Bugfix release procedure
+### Bugfix releases
 - Have a PR into `main` for which
   - The _bugfix number_ of the `__version__` string in `xplt/__init__.py` is incremented
   - CI passes
 - Merge the PR 🚀
 - Update the GitHub release to mention the bugfix
 
-### Minor and major release procedure
+### Minor and major releases
 - Have a PR into `main` for which
   - The _minor or major number_ of the `__version__` string in `xplt/__init__.py` is incremented
   - CI passes
