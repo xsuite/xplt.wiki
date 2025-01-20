@@ -9,7 +9,7 @@ Please make sure the example notebooks used for documentation are up-to-date, si
   - The _bugfix number_ of the `__version__` string in `xplt/__init__.py` is incremented
   - CI passes
 - Merge the PR 🚀
-- Update the GitHub release to mention the bugfix
+- Update the GitHub release of the associated minor revision to point to the new tag and include a note on the fix
 
 ### Minor and major releases
 - Have a PR into `main` for which
