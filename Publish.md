@@ -15,7 +15,7 @@ Please make sure the example notebooks used for documentation are up-to-date, si
 - Have a PR into `main` for which
   - The _minor or major number_ of the `__version__` string in `xplt/__init__.py` is incremented
   - CI passes
-- Create a branch `fix-*` from `main` for future bug fixing of the previous version
+- Create a branch `main-*` from `main` for future bug fixing of the previous version (e.g. `main-1.2` when releasing 1.3.0)
 - Merge the PR 🚀
 - Create a GitHub release documenting the changes and additions to the previous version
 
