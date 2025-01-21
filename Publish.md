@@ -23,7 +23,8 @@ Please make sure the example notebooks used for documentation are up-to-date, si
 ### Information
 
 🚀 Merging a PR into main will trigger CI to do the following:
-- CI creates a matching tag via the Release trigger workflow
+- ~CI creates a matching tag via the Release trigger workflow~  
+  ⚠ This automatism is temporarily disabled, please [trigger it manually](https://github.com/xsuite/xplt/actions/workflows/release_trigger.yaml) or create a matching tag manually or via a GitHub release
 - CI builds and publishes the package to test.pypi.org  
 - CI builds the documentation and pushes it to the `gh-pages` branch, from where it is published on GitHub Pages  
 - CI publishes the package to pypi.org  
