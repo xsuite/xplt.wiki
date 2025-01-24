@@ -6,8 +6,7 @@ Publication to PyPI is automated via GitHub actions.
 - Make sure the example notebooks used for documentation are up-to-date, since they are deployed as-is
 - Update the `__version__` string in `xplt/__init__.py`, see [here](https://packaging.python.org/en/latest/discussions/versioning/) for formats
 - Create a PR into `main` 
-- When releasing a major or minor version:
-  - Create a branch `main-*` from `main` for future bug fixing of the previous version (e.g. `main-1.2` when releasing 1.3.0)
+- When releasing a major or minor version: Create a branch `main-*` from `main` for future bug fixing of the previous version (e.g. `main-1.2` when releasing 1.3.0)
 
 ### Release
 - Merge the PR 🚀
