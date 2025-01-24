@@ -6,14 +6,21 @@ Please make sure the example notebooks used for documentation are up-to-date, si
 
 ### Bugfix releases
 - Have a PR into `main` for which
-  - The _bugfix number_ of the `__version__` string in `xplt/__init__.py` is incremented
+  - The _bugfix number_ of the `__version__` string "<major>.<minor>.<bugfix>" in `xplt/__init__.py` is incremented
   - CI passes
 - Merge the PR 🚀
 - Update the GitHub release of the associated minor revision to point to the new tag and include a note on the fix
 
+### Pre-releases
+- Have a PR into `main` for which
+  - The _release candidate number_ of the `__version__` string "<major>.<minor>.0-rc<rcnum>" in `xplt/__init__.py` is added or incremented
+  - CI passes
+- Merge the PR 🚀
+- Create a GitHub pre-release documenting the changes and additions to the previous version
+
 ### Minor and major releases
 - Have a PR into `main` for which
-  - The _minor or major number_ of the `__version__` string in `xplt/__init__.py` is incremented
+  - The _minor or major number_ of the `__version__` string "<major>.<minor>.<bugfix>" in `xplt/__init__.py` is incremented
   - CI passes
 - Create a branch `main-*` from `main` for future bug fixing of the previous version (e.g. `main-1.2` when releasing 1.3.0)
 - Merge the PR 🚀
