@@ -7,3 +7,7 @@ This wiki contains documentation for developers and contributors:
 - [Contributing and submitting PRs](contributing)
 - [Maintenance and dependency management](maintenance)
 - [Publishing a new version](publish)
+
+A note on the branch structure:
+- `dev` branch is for development
+- `main` branch is considered stable and should be up-to-date with the latest released version
