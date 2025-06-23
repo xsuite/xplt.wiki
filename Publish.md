@@ -19,9 +19,8 @@ Bug-fix versions should be published ASAP, but have minimal invasive changes com
   - For release-candidates, create a GitHub pre-release and then keep updating it until it becomes stable
   - For major or minor releases, ensure the GitHub release documents all changes and additions since the previous version, then change it from "pre-release" to "latest"
   - For bugfixes, edit the corresponding GitHub release (update notes and associated tag)
-- ~CI creates a matching tag via the Release trigger workflow~  
-  ⚠ This automatism is temporarily disabled, please [trigger it manually](https://github.com/xsuite/xplt/actions/workflows/release_trigger.yaml) or create a tag manually or via the GitHub release. The tag must be of the form "v" + version string from `xplt/__init__.py`.
-- CI builds and publishes the package to test.pypi.org  
-- CI builds the documentation and pushes it to the `gh-pages` branch, from where it is published on GitHub Pages  
-- CI publishes the package to pypi.org  
+- Creating a tag via GitHub will trigger the CI release workflow (you can also create the tag manually or [trigger the workflow manually](https://github.com/xsuite/xplt/actions/workflows/release_trigger.yaml). The tag must be of the form "v" + version string from `xplt/__init__.py`.
+  - CI builds and publishes the package to test.pypi.org  
+  - CI builds the documentation and pushes it to the `gh-pages` branch, from where it is published on GitHub Pages  
+  - CI publishes the package to pypi.org  
 
