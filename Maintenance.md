@@ -14,7 +14,7 @@ Push it to the `dev` branch, this will trigger CI to update the generated `*.txt
 - Add python version in `.github/workflows/dependencies.yaml` and push to a new branch
 - Run the workflow manually at https://github.com/xsuite/xplt/actions/workflows/dependencies.yaml against the new branch
 - This will generate requirements files for the new python version and open a PR
-- In that PR, add python version in `.github/workflows/test.yaml`, push and wait for CI to pass (or fix it)
+- In that PR, add python version in `.github/workflows/test.yaml` and `.github/workflows/dependencies.yaml`, push and wait for CI to pass (or fix it)
 
 
 
