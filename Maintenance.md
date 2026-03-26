@@ -23,3 +23,15 @@ Push it to the `dev` branch, this will trigger CI to update the generated `*.txt
 ## Drop python versions
 - Remove the python version from `.github/workflows/dependencies.yaml` and `.github/workflows/test.yaml`, and delete the `requirements/*-requirements-pyX.XX.txt` files 
 - [Edit the GitHub project settings > Branches > Branch protection rules > main](https://github.com/xsuite/xplt/settings/branch_protection_rules/30787857) and remove "pytest (3.XX)" from the required status checks
+
+## Resolve test failure after dependency updates
+In case the PR opened by the automatic dependency update action fails some of the tests, a manual checkout and debugging is required
+```bash
+git checkout deps/dependency-updates
+git pull
+source .venv/bin/activate
+pip install -r requirements/tests-requirements-py3.13.txt # adjust python version
+pip install -e .
+pytest -v -W error::RuntimeWarning
+# resolve issues, commit and push ...
+```
