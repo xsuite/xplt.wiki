@@ -25,7 +25,12 @@ Push it to the `dev` branch, this will trigger CI to update the generated `*.txt
 - [Edit the GitHub project settings > Branches > Branch protection rules > main](https://github.com/xsuite/xplt/settings/branch_protection_rules/30787857) and remove "pytest (3.XX)" from the required status checks
 
 ## Resolve test failure after dependency updates
-In case the PR opened by the automatic dependency update action fails some of the tests, a manual checkout and debugging is required
+In case the PR opened by the automatic dependency update action fails some of the tests, a manual checkout and debugging is required.
+
+If resolving the issue requires changes to the dependency definitions in `requirements/*.in` or `pyproject.toml`, those changes first have to be pushed to `main`. This will trigger the [dependency update workflow](https://github.com/xsuite/xplt/actions/workflows/dependencies.yaml) to make sure all requirements files are synched properly and updated the PR.
+
+In any case, you can then work on the `deps/dependency-updates` branch, debug the error or simply rerun the example jupyter notebooks. If it's just visual differences, committing the new reference outputs might be sufficient to resolve the issue.
+
 ```bash
 git checkout deps/dependency-updates
 git pull
@@ -35,3 +40,5 @@ pip install -e .
 pytest -v -W error::RuntimeWarning
 # resolve issues, commit and push ...
 ```
+
+
