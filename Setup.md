@@ -13,8 +13,9 @@ Create the virtual environment and install dependencies:
 ```bash
 # Minimal setup
 uv sync --group dev
-# CFor a complete setup to be able to run example notebooks, tests and build the docs:
-uv sync --group dev --group examples --group test --group docs --extra full
+
+# Complete setup to be able to run example notebooks, tests and build the docs:
+uv sync --all-groups --all-extras
 ```
 
 Install the Git hooks:
