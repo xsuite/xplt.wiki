@@ -40,6 +40,8 @@ The example notebooks are also part of the project's test/documentation workflow
 uv run pytest
 ```
 
+See [Testing](https://github.com/xsuite/xplt/wiki/Testing) for further reading.
+
 ### Building the documentation locally
 
 ```bash
