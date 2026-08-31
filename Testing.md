@@ -1,17 +1,41 @@
-## Testing
+# Testing
 
-Tests are located in the `tests` folder and run with [pytest](https://docs.pytest.org).
-The Jupyter notebooks in the `examples` directory serves both, for testing and documentation.
-CI confirms that the notebooks can be executed without errors and that their output is reproducible.
+Tests are located in the `tests` directory and are run with [pytest](https://docs.pytest.org/).
 
-When adding new functionality, it's always good to add a usage example to one the notebooks, or at least a unit test.
+The Jupyter notebooks in the `examples` directory serve both as examples and as documentation. CI verifies that the notebooks can be executed without errors and that their output is reproducible.
 
-To run the tests locally call pytest in the virtual environment (see [setup](setup)):
+When adding new functionality, it is good practice to add a usage example to one of the notebooks, or at least add a unit test.
+
+## Running the tests
+
+With a [full development setup](https://github.com/xsuite/xplt/wiki/Setup):
+
 ```bash
-source .venv/bin/activate
-pytest
+uv run pytest
 ```
 
-## Linting
+For the same warning configuration as used by CI:
 
-The project uses [pre-commit](https://pre-commit.com/) and the pre-commit CI bot to automatically check and (where possible) fix common oversights like formatting, docstrings, etc.
+```bash
+uv run pytest -v -W error::RuntimeWarning
+```
+
+## Linting and formatting
+
+The project uses [prek](https://prek.j178.dev/) to run the repository's pre-commit hooks. Ruff is used for formatting and linting, while Pylint performs additional checks.
+
+Run all hooks on the complete repository:
+
+```bash
+uv run prek run --all-files
+```
+
+This will automatically apply formatting and other available fixes. Run it before committing changes.
+
+For normal development, the hooks can also be run only on changed/staged files:
+
+```bash
+uv run prek run
+```
+
+The CI workflow runs the same checks, so running `prek` locally is the easiest way to catch formatting and linting problems before pushing.
