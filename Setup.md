@@ -1,28 +1,47 @@
+# Setting up a development environment
 
-## Setting up a development environment
+Prerequisites: Install git and [uv](https://docs.astral.sh/uv/).
 
-Prerequisites: Up-to-date python installation with pip
-
-Clone the repository
+Clone the repository:
 ```bash
 git clone git@github.com:xsuite/xplt.git
 cd xplt
 ```
 
-Setting up a virtual environment and install additional dependencies for development
+Create the virtual environment and install dependencies:
+
 ```bash
-virtualenv .venv
-source .venv/bin/activate
-pip install -r requirements/docs-requirements.txt # optional, to build documentation locally (only for the python version listed in `requirements/.python-version` file)
-pip install -r requirements/tests-requirements-py3.12.txt # adjust this to your python version
-pip install -e .
-pip install pre-commit
-pre-commit install
-git config core.autocrlf input
+# Minimal setup
+uv sync --group dev
+# CFor a complete setup to be able to run example notebooks, tests and build the docs:
+uv sync --group dev --group examples --group test --group docs --extra full
 ```
 
-Launch a Jupyter session for testing and debugging of the example notebooks
+Install the Git hooks:
+
 ```bash
-source .venv/bin/activate
-jupyter lab
+uv run prek install
+```
+
+
+### Launching Jupyter
+
+Launch Jupyter Lab for testing and debugging the example notebooks:
+
+```bash
+uv run jupyter lab
+```
+
+The example notebooks are also part of the project's test/documentation workflow. If you add or modify an example, make sure that it can be executed successfully with the supported dependencies.
+
+### Running tests
+
+```bash
+uv run pytest
+```
+
+### Building the documentation locally
+
+```bash
+uv run sphinx-build docs _build/html
 ```
