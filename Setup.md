@@ -25,7 +25,7 @@ uv run prek install
 ```
 
 
-### Launching Jupyter
+### Launching Jupyter Notebooks
 
 Launch Jupyter Lab for testing and debugging the example notebooks:
 
@@ -37,14 +37,13 @@ The example notebooks are also part of the project's test/documentation workflow
 
 ### Running tests
 
-```bash
-uv run pytest
-```
-
-See [Testing](https://github.com/xsuite/xplt/wiki/Testing) for further reading.
+See [Testing](https://github.com/xsuite/xplt/wiki/Testing)
 
 ### Building the documentation locally
 
 ```bash
 uv run sphinx-build docs _build/html
+uv run -m http.server --directory _build/html
 ```
+
+
